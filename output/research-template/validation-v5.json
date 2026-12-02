@@ -1,0 +1,21 @@
+{
+  "file": "idrl-research-template-v5.pptx",
+  "sha256": "2cdddd6f419eea7625ef76f760154ea6975d79a681e1c9cae6c4a0b61f9eff31",
+  "slides": 16,
+  "nativeTables": 4,
+  "nativeCharts": 3,
+  "embeddedWorkbooks": 3,
+  "packageIntegrity": "pass",
+  "fontPolicyPassed": true,
+  "fontFamily": "Microsoft YaHei",
+  "artifactToolImportPassed": true,
+  "finalDeckRenderedPages": 16,
+  "nativePowerPointEditTestThisRevision": false,
+  "pdf": "idrl-research-template-v5.pdf",
+  "pdfRepresentation": "Raster review from finalized slide previews",
+  "visualReviewPages": 16,
+  "styleReference": "idrl-foundation-review.pdf",
+  "historicalSource": "idrl-research-template-v4.pptx",
+  "headerIdentity": "IDRL acronym lockup; complete names on cover/end",
+  "previewScale": 2
+}

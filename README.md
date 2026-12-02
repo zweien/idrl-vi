@@ -1,6 +1,6 @@
 # IDRL · 智能设计与鲁棒学习
 
-当前项目版本 **v0.3.0** · token **0.2.1** · 科研汇报模板 **v4**。更新记录见 [releases.ts](src/lib/releases.ts)。
+当前项目版本 **v0.3.0** · token **0.2.1** · 科研汇报模板 **v5**。更新记录见 [releases.ts](src/lib/releases.ts)。
 
 Intelligent Design and Robust Learning 的视觉识别与 UI 参考体系，为团队官网、科研工具和内部应用提供一致的设计约定与可复制源码。
 
@@ -21,10 +21,10 @@ Intelligent Design and Robust Learning 的视觉识别与 UI 参考体系，为�
 | 设计契约与接入资产索引 | [DESIGN.md](DESIGN.md)、[reuse-manifest.json](assets/brand/reuse-manifest.json) | 现行规范，支持自动一致性检查 |
 | 官网、工作台、助手、组件、日志 | src/pages/ | 可运行展示；真实业务均为本地模拟 |
 | 应用框架与 UI 控件 | [能力清单](docs/design/component-inventory.md) | 源码复用，尚非完整组件库 |
-| 科研汇报模板 | [PPT v4](output/research-template/idrl-research-template-v4.pptx)、[PDF](output/research-template/idrl-research-template-v4.pdf) | 16 页分层设计；原生表格 / 图表可编辑；字体未嵌入 |
+| 科研汇报模板 | [PPT v5](output/research-template/idrl-research-template-v5.pptx)、[PDF](output/research-template/idrl-research-template-v5.pdf) | 16 页分层设计；原生表格 / 图表可编辑；统一微软雅黑，字体未嵌入 |
 | 科研图表规范 | [scientific-charts.md](docs/design/scientific-charts.md) | 样式与合成示例；不代表真实研究结果 |
 
-UI 最终视觉、完整屏幕阅读器及跨浏览器人工验收尚未全部完成。没有已发布 npm 包、registry、Storybook、认证、业务后端或服务端表格。v2 / v3 PPT 与历史报告保留作参考，当前材料以 reuse-manifest 为准。
+UI 最终视觉、完整屏幕阅读器及跨浏览器人工验收尚未全部完成。没有已发布 npm 包、registry、Storybook、认证、业务后端或服务端表格。v2 / v3 / v4 PPT 与历史报告保留作参考，当前材料以 reuse-manifest 为准。
 
 ## 本地运行
 

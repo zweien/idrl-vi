@@ -39,7 +39,7 @@
 
 ## 字体、排版与布局
 
-- 英文 / 数字 Inter，中文 Noto Sans CJK SC；官方回退栈为 font.sans。代码 font.mono，数字与表格 tabular-nums。
+- 英文 / 数字 Inter，中文 Noto Sans CJK SC；官方回退栈为 font.sans。代码 font.mono，数字与表格 tabular-nums。PPT 科研汇报模板例外，全部文字统一使用微软雅黑（Microsoft YaHei）。
 - 自托管 Inter WOFF2。动态中文默认用系统回退，不导入本项目文案专用子集；静态应用用 build-web-fonts.py --crawl-dir / --text-file 为自身文案生成子集。保留 OFL 授权。
 - 正文 16px / 1.6，工具 14px / 1.5–1.6；辅助文字至少 12px。正文 400，强调 700；长名称自然换行。
 - 4px 间距基础，常用 8 / 12 / 16 / 24 / 32 / 48 / 64；控件 / 卡片 / 弹窗圆角 6 / 12 / 16px。
@@ -71,9 +71,9 @@
 
 ## 科研材料
 
-- 当前模板 output/research-template/idrl-research-template-v4.pptx：16:9、16 页、4 个原生表格、3 个图表及工作簿；v2 / v3 为历史版本。
+- 当前模板 output/research-template/idrl-research-template-v5.pptx：16:9、16 页、4 个原生表格、3 个图表及工作簿；v2 / v3 / v4 为历史版本。
 - 层次参照基础审核 PDF：页眉 / 分隔线、标题 / 导语、内容面板、页脚；封面 / 章节 / 结束可用 navy，图表内容页保持明亮。强调须对应数据。
-- 同名 PDF 为栅格审核版；PPT 可编辑但未嵌入 Inter / Noto Sans CJK SC，需安装字体。不是 POTX 母版，公式是文本示例。
+- 同名 PDF 为栅格审核版；PPT 全部文本、表格与图表统一使用微软雅黑（Microsoft YaHei），Windows / Office 环境免安装外部字体（跨软件或非 Windows 平台打开需复核换行）。字体未嵌入 PPT；不是 POTX 母版，公式是文本示例。
 - 图表规范见 [scientific-charts.md](docs/design/scientific-charts.md)，样式在 assets/brand/charts/；印刷另做 ICC 配置与打样。
 
 ## 同步与验收

@@ -16,7 +16,7 @@ function runtimeDirectory() {
 }
 
 function presentationSkill() {
-  const files = ['artifact_tool_utils.mjs', 'inspect_presentation_package_integrity.py', 'inspect_presentation_layout_geometry.py', 'render_slides.py', 'mark_artifact_operation_started.mjs'].map(file => `container_tools/${file}`);
+  const files = ['artifact_tool_utils.mjs', 'inspect_presentation_package_integrity.py', 'inspect_presentation_layout_geometry.py', 'render_slides.py'].map(file => `container_tools/${file}`);
   if (process.env.IDRL_PRESENTATIONS_SKILL) return requireFiles(path.resolve(process.env.IDRL_PRESENTATIONS_SKILL), files, 'IDRL_PRESENTATIONS_SKILL');
   const cache = path.join(process.env.CODEX_HOME || path.join(os.homedir(), '.codex'), 'plugins/cache/openai-primary-runtime/presentations');
   const versions = fs.existsSync(cache) ? fs.readdirSync(cache).sort((a, b) => b.localeCompare(a, 'en', { numeric: true })) : [];

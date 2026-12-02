@@ -1,6 +1,6 @@
 # IDRL 品牌资产与 UI 接入
 
-本目录的第一阶段视觉基础已于 2026-10-12 通过审核。设计使用规则见根目录 [DESIGN.md](../../DESIGN.md)，其他应用从 [接入指南](../../docs/design/adoption.md) 开始。当前 token 0.2.1，科研模板 v4；两者独立版本。当前资产索引为 reuse-manifest.json。
+本目录的第一阶段视觉基础已于 2026-10-12 通过审核。设计使用规则见根目录 [DESIGN.md](../../DESIGN.md)，其他应用从 [接入指南](../../docs/design/adoption.md) 开始。当前 token 0.2.1，科研模板 v5；两者独立版本。当前资产索引为 reuse-manifest.json。
 
 ## Logo
 

@@ -57,6 +57,22 @@ class AssetExportTests(unittest.TestCase):
             robustness = ET.fromstring(deck.read('ppt/slides/slide12.xml'))
             self.assertIn(str(data['robustNew'][-1] - data['robustBase'][-1]), [node.text for node in robustness.findall('.//a:t', NS)])
 
+    def test_current_deck_uses_microsoft_yahei_uniformly(self):
+        index = (ROOT / 'output/research-template/index.html').read_text(encoding='utf-8')
+        name = re.search(r'href="(idrl-research-template-[\w.-]+\.pptx)"', index).group(1)
+        deck_path = ROOT / 'output/research-template' / name
+        typefaces = set()
+        with ZipFile(deck_path) as deck:
+            for member in deck.namelist():
+                if not member.endswith('.xml'):
+                    continue
+                root = ET.fromstring(deck.read(member))
+                for elem in root.iter():
+                    if 'typeface' in elem.attrib:
+                        typefaces.add(elem.attrib['typeface'])
+        explicit = {font for font in typefaces if font and not font.startswith('+')}
+        self.assertEqual(explicit, {'Microsoft YaHei'})
+
     def test_current_pdf_preview_has_all_slides(self):
         from pypdf import PdfReader
         receipt = json.loads((ROOT / 'output/research-template/validation-current.json').read_text())

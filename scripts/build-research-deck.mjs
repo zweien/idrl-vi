@@ -8,7 +8,7 @@ import { presentationPalette } from './presentation-palette.mjs';
 const { root, presentationEnvironment } = assetRuntime;
 if (!process.send) throw new Error('Run npm run deck:build; this module is the isolated rendering worker.');
 const { runtime, skill, python } = presentationEnvironment();
-const revision = process.env.IDRL_DECK_REVISION || 'v4';
+const revision = process.env.IDRL_DECK_REVISION || 'v5';
 if (!/^[a-zA-Z0-9][a-zA-Z0-9-]*$/.test(revision)) throw new Error('IDRL_DECK_REVISION must contain only letters, numbers and hyphens.');
 const out = process.env.IDRL_DECK_OUTPUT_DIR ? path.resolve(process.env.IDRL_DECK_OUTPUT_DIR) : path.join(root,'output/research-template');
 const finalPath = path.join(out, `idrl-research-template-${revision}.pptx`);
@@ -25,13 +25,13 @@ await fs.mkdir(previewDir, { recursive: true });
 const p = Presentation.create({ slideSize: { width: 1280, height: 720 } });
 const tokens = JSON.parse(await fs.readFile(process.env.IDRL_TOKEN_FILE || path.join(root,'assets/brand/tokens.json'),'utf8'));
 const C = presentationPalette(tokens);
-const font = 'Noto Sans CJK SC';
+const font = 'Microsoft YaHei';
 p.theme.defaultFont = font;
 const sectionOf = ['OPENING','OVERVIEW','QUESTION','QUESTION','POSITIONING','METHOD','OBJECTIVE','PROTOCOL','RESULTS','LEARNING','ABLATION','ROBUSTNESS','QUALITATIVE','CONCLUSION','RESOURCES','DISCUSSION'];
-function text(s,t,x,y,w,h,size=28,color=C.ink,bold=false,latin=false) {
+function text(s,t,x,y,w,h,size=28,color=C.ink,bold=false) {
   const a=s.shapes.add({geometry:'textbox',position:{left:x,top:y,width:w,height:h},fill:'none',line:{fill:'none',width:0}});
   a.text=t; a.text.insets=0;
-  a.text.style={typeface:latin?'Inter':font,fontSize:size,color,bold}; return a;
+  a.text.style={typeface:font,fontSize:size,color,bold}; return a;
 }
 function rect(s,x,y,w,h,fill,line='none',radius=0) {
   return s.shapes.add({geometry:radius?'roundRect':'rect',borderRadius:radius,position:{left:x,top:y,width:w,height:h},fill,line:{fill:line,width:line==='none'?0:1}});
@@ -48,12 +48,12 @@ async function slide(title='',sub='',dark=false) {
   const s=p.slides.add(); s.background.fill=dark?C.navy:C.white;
   const n=p.slides.items.length, label=sectionOf[n-1];
   await logo(s,dark);
-  text(s,`${label}  /  ${String(n).padStart(2,'0')}`,916,49,300,26,16,dark?C.cool:C.muted,true,true);
+  text(s,`${label}  /  ${String(n).padStart(2,'0')}`,916,49,300,26,16,dark?C.cool:C.muted,true);
   rect(s,64,102,1152,1,dark?'#405780':C.rule);
   if(title) text(s,title,64,134,1152,72,48,dark?C.white:C.ink,true);
   if(sub) text(s,sub,64,214,1152,38,22,dark?C.cool:C.muted);
-  text(s,'IDRL / RESEARCH TEMPLATE',64,676,900,24,14,dark?C.cool:C.muted,false,true);
-  text(s,`${String(n).padStart(2,'0')} / 16`,1130,676,86,24,14,dark?C.cool:C.muted,false,true);
+  text(s,'IDRL / RESEARCH TEMPLATE',64,676,900,24,14,dark?C.cool:C.muted,false);
+  text(s,`${String(n).padStart(2,'0')} / 16`,1130,676,86,24,14,dark?C.cool:C.muted,false);
   return s;
 }
 function foot(s,t){text(s,t,64,636,1152,30,17,C.muted);}
@@ -72,7 +72,7 @@ await fs.writeFile(path.join(out,'illustrative-data.json'),JSON.stringify({notic
 function chart(s,type,categories,a,b,yTitle,max,{x=64,y=274,w=832,h=330}={}) {
   const series=[{name:'Baseline',values:a,fill:C.navy,line:{fill:C.navy,width:3,style:'dashed'},marker:{symbol:'square',size:8,fill:C.navy}},{name:'Proposed',values:b,fill:C.blue,line:{fill:C.blue,width:3,style:'solid'},marker:{symbol:'circle',size:8,fill:C.blue}}];
   const ch=s.charts.add(type,{position:{left:x,top:y,width:w,height:h},categories,series,hasLegend:true,legend:{position:'bottom',textStyle:{fontSize:20,fill:C.ink}},barOptions:{direction:'column',grouping:'clustered',gapWidth:100},lineOptions:{smooth:false},xAxis:{textStyle:{fontSize:19,fill:C.muted}},yAxis:{title:yTitle,min:0,max,numberFormatCode:max===100?'0':'0.0',textStyle:{fontSize:19,fill:C.muted},majorGridlines:{fill:C.rule,width:1,style:'solid'}},chartFill:C.white,plotAreaFill:C.white,dataLabels:{showValue:type==='bar',position:'outEnd',textStyle:{fontSize:19,fill:C.ink}}});
-  applyPresentationChartFont(ch,{fontFamily:'Inter'});return ch;
+  applyPresentationChartFont(ch,{fontFamily:font});return ch;
 }
 
 // 01 — A navy cover with the same original geometry and quiet hierarchy as the VI board.
@@ -82,18 +82,18 @@ text(s,'研究报告标题',64,224,700,110,72,C.white,true);
 text(s,'在这里写一句清晰的研究主张',64,348,710,60,32,C.cool);
 rect(s,64,442,48,5,C.cyan);
 text(s,'智能设计与鲁棒学习',64,486,730,44,28,C.white,true);
-text(s,'Intelligent Design and Robust Learning',64,538,750,36,22,C.cool,false,true);
+text(s,'Intelligent Design and Robust Learning',64,538,750,36,22,C.cool);
 text(s,'汇报人姓名  ·  学术交流 / 组会  ·  YYYY.MM',64,608,1100,34,22,C.cool);
 
 // 02 — A three-part report map, with stronger color reserved for the main narrative.
 s=await slide('从研究问题到证据','汇报结构 · 按研究内容替换以下标题');
 const agenda=[['01','问题与假设','研究对象、现有不足，\n以及可检验的假设。',C.navy,C.white],['02','方法与实验','核心机制、公平对照，\n以及复现条件。',C.blue,C.white],['03','证据与边界','主要结果、失效条件，\n以及下一步验证。',C.pale,C.navy]];
-agenda.forEach(([n,title,body,bg,fg],i)=>{const x=64+i*392;panel(s,x,282,368,296,bg);text(s,n,x+28,304,300,70,54,fg,true,true);text(s,title,x+28,396,312,48,30,fg,true);text(s,body,x+28,462,312,86,23,fg);});
+agenda.forEach(([n,title,body,bg,fg],i)=>{const x=64+i*392;panel(s,x,282,368,296,bg);text(s,n,x+28,304,300,70,54,fg,true);text(s,title,x+28,396,312,48,30,fg,true);text(s,body,x+28,462,312,86,23,fg);});
 foot(s,'问题定义 → 方法验证 → 证据边界：让研究主张与证据逐项对应。');
 
 // 03 — Chapter divider, not another content page.
 s=await slide('','',true);watermark(s,900,236,310,176);
-text(s,'01',64,190,200,144,112,C.soft,true,true);
+text(s,'01',64,190,200,144,112,C.soft,true);
 text(s,'问题与假设',292,254,800,100,68,C.white,true);
 text(s,'用一个明确的问题，串起方法与证据。',292,374,900,58,28,C.cool);
 rect(s,292,490,52,5,C.cyan);
@@ -115,13 +115,13 @@ foot(s,'引用格式：[1] 作者. 论文标题. 会议 / 期刊, 年份. DOI / 
 // 06 — Native editable flow blocks with one emphasized mechanism.
 s=await slide('方法：从输入到可验证输出','流程图中的模块与文字均可编辑');
 const nodes=[['输入','数据 / 约束'],['表征','编码 / 结构'],['优化','目标 / 学习'],['输出','设计 / 预测']];
-nodes.forEach((n,i)=>{const x=64+i*294,active=i===2;panel(s,x,298,270,188,active?C.navy:C.pale);text(s,`0${i+1}`,x+24,318,218,34,20,active?C.soft:C.blue,true,true);text(s,n[0],x+24,365,218,48,34,active?C.white:C.navy,true);text(s,n[1],x+24,429,218,36,22,active?C.cool:C.muted);if(i<3)text(s,'→',x+271,365,24,46,26,C.blue);});
+nodes.forEach((n,i)=>{const x=64+i*294,active=i===2;panel(s,x,298,270,188,active?C.navy:C.pale);text(s,`0${i+1}`,x+24,318,218,34,20,active?C.soft:C.blue,true);text(s,n[0],x+24,365,218,48,34,active?C.white:C.navy,true);text(s,n[1],x+24,429,218,36,22,active?C.cool:C.muted);if(i<3)text(s,'→',x+271,365,24,46,26,C.blue);});
 panel(s,64,526,1152,84,C.navy);text(s,'核心机制',88,548,198,44,28,C.white,true);text(s,'[说明决定性设计，以及它对应的实验验证。]',310,548,878,44,25,C.white);
 
 // 07 — The objective and symbol dictionary form two distinct reading levels.
 s=await slide('目标函数与符号约定','替换为实际数学表达式；此处为可编辑文本示例');
 panel(s,64,282,480,320,C.navy);text(s,'优化目标',92,306,424,40,25,C.cool,true);
-text(s,'L = Ltask\n  + λ Lrobust',92,376,424,142,47,C.white,true,true);
+text(s,'L = Ltask\n  + λ Lrobust',92,376,424,142,47,C.white,true);
 text(s,'主任务  +  鲁棒性约束',92,550,424,32,22,C.cool);
 table(s,[['符号','含义','报告要求'],['Ltask','主任务损失','定义计算方式\n与归一化'],['Lrobust','鲁棒约束项','说明扰动集合\n与适用条件'],['λ','权重系数','报告取值\n与选择依据']],{x:568,y:282,w:648,h:320,widths:[118,208,322],size:21});
 foot(s,'符号定义应与实现、配置和实验记录保持一致。');
@@ -137,7 +137,7 @@ foot(s,'复现入口：[代码仓库 / commit]  ·  [配置文件]  ·  [数据�
 s=await slide('主要结果：任务间对比','准确率（%）↑ · 示例数据，不代表真实研究结论');
 chart(s,'bar',demo.categories,demo.baseline,demo.proposed,'Accuracy (%)',100);
 panel(s,936,282,280,320,C.navy);text(s,'示例差值',960,306,232,38,26,C.white,true);text(s,'Proposed − Baseline / 百分点',960,350,232,50,17,C.cool);
-demo.categories.forEach((name,i)=>{text(s,name,960,410+i*58,116,32,22,C.cool,false,true);text(s,`+${demo.proposed[i]-demo.baseline[i]}`,1090,400+i*58,102,52,38,C.white,true,true);});
+demo.categories.forEach((name,i)=>{text(s,name,960,410+i*58,116,32,22,C.cool);text(s,`+${demo.proposed[i]-demo.baseline[i]}`,1090,400+i*58,102,52,38,C.white,true);});
 foot(s,'示例为单组展示值；正式报告须补充运行次数、预算及不确定性。');
 
 // 10 — A broad chart surface and two short interpretation notes.
@@ -155,7 +155,7 @@ foot(s,'此页仅演示排版；不能据此推断真实因果关系或显著性
 s=await slide('鲁棒性：性能随扰动的变化','横轴：归一化扰动强度 · 纵轴：准确率（%）↑ · 示例数据');
 chart(s,'line',demo.noise,demo.robustBase,demo.robustNew,'Accuracy (%)',100);
 panel(s,936,282,280,320,C.navy);text(s,'末端对比 / 示例',960,306,232,38,23,C.cool,true);
-text(s,String(demo.robustNew.at(-1)-demo.robustBase.at(-1)),960,370,232,100,78,C.white,true,true);
+text(s,String(demo.robustNew.at(-1)-demo.robustBase.at(-1)),960,370,232,100,78,C.white,true);
 text(s,'个百分点',960,470,232,42,26,C.white,true);
 text(s,'强度 0.20 下\nProposed − Baseline',960,532,232,58,20,C.cool);
 foot(s,'正式报告须定义扰动类型、强度单位、攻击预算和评价协议。');
@@ -183,12 +183,12 @@ s=await slide('','',true);watermark(s,824,222,392,223);
 text(s,'讨论与交流',64,234,740,110,76,C.white,true);
 rect(s,64,382,48,5,C.cyan);
 text(s,'智能设计与鲁棒学习',64,426,760,48,30,C.white,true);
-text(s,'Intelligent Design and Robust Learning',64,486,790,40,23,C.cool,false,true);
+text(s,'Intelligent Design and Robust Learning',64,486,790,40,23,C.cool);
 rect(s,64,566,1152,1,'#405780');
 [['严谨','清晰结构 · 精确表达'],['探索','连接方法 · 持续迭代'],['开放','共享语言 · 协作创造']].forEach(([title,body],i)=>{const x=64+i*392;text(s,title,x,588,368,36,25,C.white,true);text(s,body,x,628,368,28,18,C.cool);});
 for (const sl of p.slides.items) sl.speakerNotes.text='IDRL 科研汇报模板。方括号为待替换内容；所有数值为合成示例，不代表团队成果。';
 await (await PresentationFile.exportPptx(p)).save(path.join(tmp,'candidate.pptx'));
-const result=await finalizePresentation({workspaceDir:root,candidatePath:path.join(tmp,'candidate.pptx'),finalPath,pythonExecutable:python,explicitTotalSlideCount:16,integrityValidatorPath:path.join(skill,'container_tools/inspect_presentation_package_integrity.py'),layoutValidatorPath:path.join(skill,'container_tools/inspect_presentation_layout_geometry.py'),layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-heading-fit',...[5,7,8,11].flatMap(n=>['--require-native-table-slide',String(n)])],requiredNativeTableOwnerSlides:[5,7,8,11],requiredNativeChartOwnerSlides:[9,10,12],materializeLiteralChartWorkbooks:true,fontPolicy:{basis:'design',families:['Inter',font]},verifyArtifactToolImport:true,receiptPath:path.join(tmp,'validation.json')});
+const result=await finalizePresentation({workspaceDir:root,candidatePath:path.join(tmp,'candidate.pptx'),finalPath,pythonExecutable:python,explicitTotalSlideCount:16,integrityValidatorPath:path.join(skill,'container_tools/inspect_presentation_package_integrity.py'),layoutValidatorPath:path.join(skill,'container_tools/inspect_presentation_layout_geometry.py'),layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-heading-fit',...[5,7,8,11].flatMap(n=>['--require-native-table-slide',String(n)])],requiredNativeTableOwnerSlides:[5,7,8,11],requiredNativeChartOwnerSlides:[9,10,12],materializeLiteralChartWorkbooks:true,fontPolicy:{basis:'design',families:[font]},verifyArtifactToolImport:true,receiptPath:path.join(tmp,'validation.json')});
 const finalized = await PresentationFile.importPptx(await FileBlob.load(finalPath));
 for (let i=0;i<finalized.slides.items.length;i++) {
   const preview = await finalized.export({slide:finalized.slides.items[i],format:'png',scale:2});
