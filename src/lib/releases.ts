@@ -3,6 +3,10 @@ export type Release = { version: string; date: string; title: LocalizedText; com
 
 // Published history only. Add the new release after its changes are committed.
 export const releases:Release[] = [
+  {version:'0.3.1',date:'2026-12-02',commit:'a425031406f30cb29411b81c92a2bd9fba444a39',title:{zh:'科研汇报模板 v5 统一微软雅黑字体',en:'Research presentation template v5 with Microsoft YaHei typography'},changes:[
+    {type:'improved',text:{zh:'科研汇报模板升级至 v5，全部文本、表格与原生图表统一改用微软雅黑（Microsoft YaHei），同步更新 16 页预览图、审核 PDF、DESIGN.md 与 reuse-manifest；v4 保留作历史参考。',en:'Updated the research presentation template to v5 using Microsoft YaHei across all text, tables, and native charts, refreshing the 16 slide previews, review PDF, DESIGN.md, and reuse-manifest while preserving v4 as history.'}},
+    {type:'fixed',text:{zh:'更新 PPT 构建环境发现逻辑以兼容当前版本 presentations 技能，并新增 PPTX 字体统一性自动化回归测试。',en:'Updated presentation runtime discovery for the current presentations skill layout and added automated PPTX font-uniformity regression checks.'}},
+  ]},
   {version:'0.3.0',date:'2026-10-16',commit:'3ee8473cfb69a609a38ef19bab1a5ff828fc7e6d',title:{zh:'独立 UI 接入与统一品牌资产构建',en:'Standalone UI adoption and unified brand asset builds'},changes:[
     {type:'added',text:{zh:'提供独立公共样式入口和接入示例，无需加载展示站样式；补充深浅主题与宿主样式隔离验证。',en:'Added a standalone public stylesheet and adoption example without showcase styles, with light/dark theme and host-style isolation checks.'}},
     {type:'improved',text:{zh:'分离 UI 接入校验与全仓库资产审计，导出快照支持依赖闭包检查和逐文件 SHA-256 校验。',en:'Separated UI adoption validation from repository-wide asset auditing, with dependency closure and per-file SHA-256 checks for exported snapshots.'}},
