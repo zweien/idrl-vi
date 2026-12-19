@@ -18,6 +18,9 @@
     "brand:build": "node scripts/build-brand.cjs",
     "deck:check": "node scripts/asset-runtime.cjs deck",
     "deck:build": "node scripts/build-deck.cjs",
+    "deck:work": "node scripts/build-deck.cjs work",
+    "deck:sync": "node scripts/deck-assets.mjs sync",
+    "deck:pack": "npm run vi:check && node scripts/deck-assets.mjs pack",
     "test:assets": "node --test tests/asset-runtime.test.cjs tests/presentation-palette.test.mjs",
     "vi:check:ui": "node scripts/vi-kit.mjs check-ui",
     "vi:verify": "node scripts/vi-kit.mjs verify"

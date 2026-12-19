@@ -46,7 +46,7 @@
 
 ## 本仓库的可复用资产
 
-- `output/research-template/idrl-research-template-v5.pptx`：16 页可编辑汇报模板，含 3 张原生图表、4 张原生表格，全部文本与图表统一使用微软雅黑（Microsoft YaHei）。
+- `output/research-template/idrl-research-template-v6.pptx`：16 页可编辑汇报模板，含 3 张原生图表、4 张原生表格，全部文本与图表统一使用微软雅黑（Microsoft YaHei）。
 - `output/research-template/illustrative-data.json`：PPT 图表的完整合成数据。
 - `assets/brand/charts/idrl.mplstyle`：由 `scripts/brand-styles.py` 从 tokens.json 生成的 Matplotlib 样式；修改配色应修改 token 后重新生成。
 - `scripts/build-scientific-charts.py`：导出比较柱图、学习曲线、鲁棒性曲线与重复运行误差图；输出到 `output/scientific-charts/`。
@@ -54,7 +54,7 @@
 
 ## 使用边界
 
-PPTX 中的图表及数据工作簿可编辑；方法框图为可编辑形状与文字。公式页目前是文本公式示例，不是原生数学公式对象。Logo 使用原始资产导出的图片，保持比例。模板按页面复制使用，尚未制作自定义 PowerPoint 母版或 POTX。PPT 统一使用微软雅黑（Microsoft YaHei），Windows / Office 免安装仓库字体；跨软件或非 Windows 平台打开后需复核换行与图表布局。
+PPTX 中的图表及数据工作簿可编辑；方法框图为可编辑形状与文字。公式页目前是文本公式示例，不是原生数学公式对象。Logo 使用原始资产导出的图片，保持比例。模板按页面复制使用，正文标题和副标题共用版式，文件为 PPTX。PPT 统一使用微软雅黑（Microsoft YaHei），Windows / Office 免安装仓库字体；跨软件或非 Windows 平台打开后需复核换行与图表布局。
 
 
-v5 延续 v4 的深浅面板信息层次，并将全部文本、表格与图表字体统一为微软雅黑（Microsoft YaHei）；任务差值及鲁棒性末端差值由同一份合成数据计算，不表示真实研究结论。
+v6 延续 v5 的深浅面板信息层次，并将全部文本、表格与图表字体统一为微软雅黑（Microsoft YaHei）；任务差值及鲁棒性末端差值由同一份合成数据计算，不表示真实研究结论。

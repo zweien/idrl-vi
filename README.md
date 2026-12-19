@@ -1,6 +1,6 @@
 # IDRL · 智能设计与鲁棒学习
 
-当前项目版本 **v0.3.1** · token **0.2.1** · 科研汇报模板 **v5**。更新记录见 [releases.ts](src/lib/releases.ts)。
+当前项目版本 **v0.3.1** · token **0.2.1** · 科研学术汇报 **v6** · 综合工作汇报 **v1**。更新记录见 [releases.ts](src/lib/releases.ts)。
 
 Intelligent Design and Robust Learning 的视觉识别与 UI 参考体系，为团队官网、科研工具和内部应用提供一致的设计约定与可复制源码。
 
@@ -21,10 +21,13 @@ Intelligent Design and Robust Learning 的视觉识别与 UI 参考体系，为�
 | 设计契约与接入资产索引 | [DESIGN.md](DESIGN.md)、[reuse-manifest.json](assets/brand/reuse-manifest.json) | 现行规范，支持自动一致性检查 |
 | 官网、工作台、助手、组件、日志 | src/pages/ | 可运行展示；真实业务均为本地模拟 |
 | 应用框架与 UI 控件 | [能力清单](docs/design/component-inventory.md) | 源码复用，尚非完整组件库 |
-| 科研汇报模板 | [PPT v5](output/research-template/idrl-research-template-v5.pptx)、[PDF](output/research-template/idrl-research-template-v5.pdf) | 16 页分层设计；原生表格 / 图表可编辑；统一微软雅黑，字体未嵌入 |
+| 科研学术汇报 | [PPT v6](output/research-template/idrl-research-template-v6.pptx)、[PDF](output/research-template/idrl-research-template-v6.pdf)、[逐页预览](output/research-template/index.html) | 16 页，4 张原生表格和 3 张带工作簿的图表 |
+| 综合工作汇报 | [PPT v1](output/work-template/idrl-work-template-v1.pptx)、[PDF](output/work-template/idrl-work-template-v1.pdf)、[逐页预览](output/work-template/index.html) | 14 页，模拟项目的架构、交接、复核、成效和计划 |
+| 图形资产库 | [离线速查器](skills/idrl-deck-craft/assets/packs/IDRL-离线图标速查器.html)、[图标与流程示意图库](skills/idrl-deck-craft/assets/packs/IDRL-离线图标与流程示意图库.pptx) | 162 个专业图标与 25 个第三方标志 |
+| 演示系统 | [演示规范与分发](docs/design/presentations.md)、[idrl-deck-craft](skills/idrl-deck-craft/SKILL.md) | `npm run deck:pack` 生成独立离线包 |
 | 科研图表规范 | [scientific-charts.md](docs/design/scientific-charts.md) | 样式与合成示例；不代表真实研究结果 |
 
-UI 最终视觉、完整屏幕阅读器及跨浏览器人工验收尚未全部完成。没有已发布 npm 包、registry、Storybook、认证、业务后端或服务端表格。v2 / v3 / v4 PPT 与历史报告保留作参考，当前材料以 reuse-manifest 为准。
+UI 最终视觉、完整屏幕阅读器及跨浏览器人工验收尚未全部完成。没有已发布 npm 包、registry、Storybook、认证、业务后端或服务端表格。v2 至 v5 科研 PPT 与历史报告保留作参考，当前材料以 reuse-manifest 为准。
 
 ## 本地运行
 

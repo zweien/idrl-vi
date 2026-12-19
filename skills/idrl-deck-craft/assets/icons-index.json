@@ -1,0 +1,1727 @@
+{
+  "version": "1.1.0",
+  "categories": [
+    {
+      "id": "aerospace",
+      "label": "空天与无人装备"
+    },
+    {
+      "id": "defense",
+      "label": "海陆装备与感知指挥"
+    },
+    {
+      "id": "tech-ai",
+      "label": "前沿 AI、算力与智能硬件"
+    },
+    {
+      "id": "tech-physics",
+      "label": "物理场、数学与三维几何"
+    },
+    {
+      "id": "tech-infra",
+      "label": "通信导航、能源与工程测试"
+    },
+    {
+      "id": "architecture",
+      "label": "架构、协议与双网安全"
+    },
+    {
+      "id": "research",
+      "label": "科研仿真与知识检索"
+    },
+    {
+      "id": "office",
+      "label": "管理、办公与协同"
+    },
+    {
+      "id": "logos",
+      "label": "大模型与工程生态 Logo"
+    }
+  ],
+  "count": 187,
+  "items": [
+    {
+      "id": "air-force",
+      "file": "icons/air-force.svg",
+      "category": "aerospace",
+      "name": "空中编队",
+      "keywords": "编队 空军 协同 集群 formation",
+      "source": "game-icons:air-force",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "bomber",
+      "file": "icons/bomber.svg",
+      "category": "aerospace",
+      "name": "轰炸机",
+      "keywords": "轰炸机 大飞机 bomber",
+      "source": "game-icons:bomber",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "drone",
+      "file": "icons/drone.svg",
+      "category": "aerospace",
+      "name": "多旋翼无人机",
+      "keywords": "无人机 旋翼 低空 drone uav",
+      "source": "tabler:drone",
+      "license": "MIT"
+    },
+    {
+      "id": "helicopter",
+      "file": "icons/helicopter.svg",
+      "category": "aerospace",
+      "name": "直升机",
+      "keywords": "直升机 无人直升机 helicopter",
+      "source": "tabler:helicopter",
+      "license": "MIT"
+    },
+    {
+      "id": "jet-fighter",
+      "file": "icons/jet-fighter.svg",
+      "category": "aerospace",
+      "name": "战斗机",
+      "keywords": "战机 歼击机 航空 飞行器 fighter jet",
+      "source": "game-icons:jet-fighter",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "light-fighter",
+      "file": "icons/light-fighter.svg",
+      "category": "aerospace",
+      "name": "固定翼无人机",
+      "keywords": "无人机 固定翼 侦察机 uav fighter",
+      "source": "game-icons:light-fighter",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "missile",
+      "file": "icons/missile.svg",
+      "category": "aerospace",
+      "name": "导弹",
+      "keywords": "导弹 巡航 弹道 高超声速 missile",
+      "source": "at-icons:missile",
+      "license": "MIT"
+    },
+    {
+      "id": "missile-launcher",
+      "file": "icons/missile-launcher.svg",
+      "category": "aerospace",
+      "name": "导弹发射车",
+      "keywords": "发射车 机动发射 导弹车 launcher",
+      "source": "game-icons:missile-launcher",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "missile-pod",
+      "file": "icons/missile-pod.svg",
+      "category": "aerospace",
+      "name": "多管火箭/弹仓",
+      "keywords": "火箭炮 弹仓 发射箱 pod",
+      "source": "game-icons:missile-pod",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "missile-swarm",
+      "file": "icons/missile-swarm.svg",
+      "category": "aerospace",
+      "name": "蜂群/饱和打击",
+      "keywords": "蜂群 弹群 协同打击 swarm",
+      "source": "game-icons:missile-swarm",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "orbital",
+      "file": "icons/orbital.svg",
+      "category": "aerospace",
+      "name": "卫星星座轨道",
+      "keywords": "星座 轨道 空间站 orbit",
+      "source": "game-icons:orbital",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "orbital-rays",
+      "file": "icons/orbital-rays.svg",
+      "category": "aerospace",
+      "name": "天基链路/载荷",
+      "keywords": "星地链路 遥感 卫星载荷 orbital",
+      "source": "game-icons:orbital-rays",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "plane",
+      "file": "icons/plane.svg",
+      "category": "aerospace",
+      "name": "飞行器(线性)",
+      "keywords": "飞机 飞行器 航空 plane aircraft",
+      "source": "lucide:plane",
+      "license": "ISC"
+    },
+    {
+      "id": "quadcopter",
+      "file": "icons/quadcopter.svg",
+      "category": "aerospace",
+      "name": "四旋翼无人机",
+      "keywords": "四旋翼 无人机 quadcopter",
+      "source": "mdi:quadcopter",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "rocket",
+      "file": "icons/rocket.svg",
+      "category": "aerospace",
+      "name": "运载火箭",
+      "keywords": "火箭 航天 发射 rocket",
+      "source": "tabler:rocket",
+      "license": "MIT"
+    },
+    {
+      "id": "satellite",
+      "file": "icons/satellite.svg",
+      "category": "aerospace",
+      "name": "在轨卫星",
+      "keywords": "卫星 航天器 风云 satellite",
+      "source": "tabler:satellite",
+      "license": "MIT"
+    },
+    {
+      "id": "satellite-dish",
+      "file": "icons/satellite-dish.svg",
+      "category": "aerospace",
+      "name": "地面测控站",
+      "keywords": "测控 天线 地面站 接收 dish",
+      "source": "lucide:satellite-dish",
+      "license": "ISC"
+    },
+    {
+      "id": "stealth-bomber",
+      "file": "icons/stealth-bomber.svg",
+      "category": "aerospace",
+      "name": "隐身轰炸机",
+      "keywords": "隐身 飞翼 轰炸机 stealth bomber",
+      "source": "game-icons:stealth-bomber",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "submarine-missile",
+      "file": "icons/submarine-missile.svg",
+      "category": "aerospace",
+      "name": "潜射导弹",
+      "keywords": "潜射 战略导弹 出水 missile",
+      "source": "game-icons:submarine-missile",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "torpedo",
+      "file": "icons/torpedo.svg",
+      "category": "aerospace",
+      "name": "鱼雷/水下航行器",
+      "keywords": "鱼雷 水下 无人潜航 torpedo uuv",
+      "source": "game-icons:torpedo",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "antenna",
+      "file": "icons/antenna.svg",
+      "category": "defense",
+      "name": "通信天线阵列",
+      "keywords": "通信 电子战 信号 antenna",
+      "source": "tabler:antenna",
+      "license": "MIT"
+    },
+    {
+      "id": "artillery-shell",
+      "file": "icons/artillery-shell.svg",
+      "category": "defense",
+      "name": "弹药载荷",
+      "keywords": "弹药 载荷 炮弹 shell",
+      "source": "game-icons:artillery-shell",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "battle-mech",
+      "file": "icons/battle-mech.svg",
+      "category": "defense",
+      "name": "地面无人平台",
+      "keywords": "无人车 机器狗 机甲 ugv mech",
+      "source": "game-icons:battle-mech",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "battle-tank",
+      "file": "icons/battle-tank.svg",
+      "category": "defense",
+      "name": "重装坦克",
+      "keywords": "坦克 履带 装甲车 tank",
+      "source": "game-icons:tank",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "battleship",
+      "file": "icons/battleship.svg",
+      "category": "defense",
+      "name": "驱逐舰/主力舰",
+      "keywords": "驱逐舰 护卫舰 战舰 battleship",
+      "source": "game-icons:battleship",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "cannon",
+      "file": "icons/cannon.svg",
+      "category": "defense",
+      "name": "火炮装备",
+      "keywords": "火炮 压制 火力 cannon",
+      "source": "game-icons:cannon",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "carrier",
+      "file": "icons/carrier.svg",
+      "category": "defense",
+      "name": "航空母舰",
+      "keywords": "航母 舰队 海军 carrier",
+      "source": "game-icons:carrier",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "crosshair",
+      "file": "icons/crosshair.svg",
+      "category": "defense",
+      "name": "目标锁定/瞄准",
+      "keywords": "瞄准 锁敌 打击 精度 target",
+      "source": "tabler:crosshair",
+      "license": "MIT"
+    },
+    {
+      "id": "laser-turret",
+      "file": "icons/laser-turret.svg",
+      "category": "defense",
+      "name": "激光/定向能防御",
+      "keywords": "激光 防御 反无人机 laser",
+      "source": "game-icons:laser-turret",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "mini-submarine",
+      "file": "icons/mini-submarine.svg",
+      "category": "defense",
+      "name": "微型潜航器",
+      "keywords": "潜航器 水下机器人 uuv",
+      "source": "game-icons:mini-submarine",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "radar",
+      "file": "icons/radar.svg",
+      "category": "defense",
+      "name": "雷达(线性)",
+      "keywords": "雷达 探测 监测 radar",
+      "source": "tabler:radar",
+      "license": "MIT"
+    },
+    {
+      "id": "radar-dish",
+      "file": "icons/radar-dish.svg",
+      "category": "defense",
+      "name": "相控阵雷达",
+      "keywords": "相控阵 雷达站 侦察 radar",
+      "source": "game-icons:radar-dish",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "radar-sweep",
+      "file": "icons/radar-sweep.svg",
+      "category": "defense",
+      "name": "雷达态势扫描",
+      "keywords": "雷达 预警 态势感知 radar",
+      "source": "game-icons:radar-sweep",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "robot",
+      "file": "icons/robot.svg",
+      "category": "defense",
+      "name": "具身智能机器人",
+      "keywords": "机器人 具身 智能体 robot",
+      "source": "tabler:robot",
+      "license": "MIT"
+    },
+    {
+      "id": "ship",
+      "file": "icons/ship.svg",
+      "category": "defense",
+      "name": "水面舰艇(线性)",
+      "keywords": "船舶 无人艇 usv ship",
+      "source": "lucide:ship",
+      "license": "ISC"
+    },
+    {
+      "id": "submarine",
+      "file": "icons/submarine.svg",
+      "category": "defense",
+      "name": "潜艇/UUV",
+      "keywords": "潜艇 无人潜航器 submarine uuv",
+      "source": "tabler:submarine",
+      "license": "MIT"
+    },
+    {
+      "id": "tank",
+      "file": "icons/tank.svg",
+      "category": "defense",
+      "name": "主战坦克(线性)",
+      "keywords": "坦克 装甲 陆战 tank",
+      "source": "tabler:tank",
+      "license": "MIT"
+    },
+    {
+      "id": "target",
+      "file": "icons/target.svg",
+      "category": "defense",
+      "name": "任务目标",
+      "keywords": "目标 靶心 指标 target",
+      "source": "lucide:target",
+      "license": "ISC"
+    },
+    {
+      "id": "turret",
+      "file": "icons/turret.svg",
+      "category": "defense",
+      "name": "防空炮塔",
+      "keywords": "防空 炮塔 阵地 turret",
+      "source": "game-icons:turret",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "warship",
+      "file": "icons/warship.svg",
+      "category": "defense",
+      "name": "水面战舰",
+      "keywords": "舰船 军舰 无人艇 warship",
+      "source": "game-icons:iron-hulled-warship",
+      "license": "CC-BY-3.0"
+    },
+    {
+      "id": "api-gateway",
+      "file": "icons/api-gateway.svg",
+      "category": "tech-ai",
+      "name": "开放 API 网关",
+      "keywords": "api 网关 接口 openapi",
+      "source": "tabler:api",
+      "license": "MIT"
+    },
+    {
+      "id": "ar-spatial",
+      "file": "icons/ar-spatial.svg",
+      "category": "tech-ai",
+      "name": "空间交互/孪生",
+      "keywords": "空间计算 数字孪生 vr ar",
+      "source": "tabler:augmented-reality-2",
+      "license": "MIT"
+    },
+    {
+      "id": "ar-view",
+      "file": "icons/ar-view.svg",
+      "category": "tech-ai",
+      "name": "AR 增强现实",
+      "keywords": "ar 增强现实 物理场投影 空间计算",
+      "source": "tabler:augmented-reality",
+      "license": "MIT"
+    },
+    {
+      "id": "binary-code",
+      "file": "icons/binary-code.svg",
+      "category": "tech-ai",
+      "name": "底层编码/算子",
+      "keywords": "二进制 底层 算子 机器码 binary",
+      "source": "lucide:binary",
+      "license": "ISC"
+    },
+    {
+      "id": "biometric",
+      "file": "icons/biometric.svg",
+      "category": "tech-ai",
+      "name": "目标识别/人脸",
+      "keywords": "识别 检测 视觉 ai face",
+      "source": "lucide:scan-face",
+      "license": "ISC"
+    },
+    {
+      "id": "circuit-board",
+      "file": "icons/circuit-board.svg",
+      "category": "tech-ai",
+      "name": "电路板/硬件底盘",
+      "keywords": "电路板 硬件 嵌入式 pcb",
+      "source": "lucide:circuit-board",
+      "license": "ISC"
+    },
+    {
+      "id": "cluster-star",
+      "file": "icons/cluster-star.svg",
+      "category": "tech-ai",
+      "name": "星型集群/联邦",
+      "keywords": "联邦 集群 中心节点 star",
+      "source": "tabler:topology-star-3",
+      "license": "MIT"
+    },
+    {
+      "id": "decision-tree",
+      "file": "icons/decision-tree.svg",
+      "category": "tech-ai",
+      "name": "决策树/搜索树",
+      "keywords": "决策树 算法 树结构 tree",
+      "source": "tabler:binary-tree-2",
+      "license": "MIT"
+    },
+    {
+      "id": "edge-cluster",
+      "file": "icons/edge-cluster.svg",
+      "category": "tech-ai",
+      "name": "边缘算力集群",
+      "keywords": "边缘计算 集群 算力单元 edge",
+      "source": "carbon:edge-cluster",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "edge-node",
+      "file": "icons/edge-node.svg",
+      "category": "tech-ai",
+      "name": "端侧智能节点",
+      "keywords": "端侧 推理 小模型 node",
+      "source": "carbon:edge-node",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "hard-drive",
+      "file": "icons/hard-drive.svg",
+      "category": "tech-ai",
+      "name": "高速存储/NAS",
+      "keywords": "存储 硬盘 nas 归档 storage",
+      "source": "lucide:hard-drive",
+      "license": "ISC"
+    },
+    {
+      "id": "iot-platform",
+      "file": "icons/iot-platform.svg",
+      "category": "tech-ai",
+      "name": "物联网/传感网",
+      "keywords": "物联网 传感器 互联 iot",
+      "source": "carbon:iot-platform",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "memory-stick",
+      "file": "icons/memory-stick.svg",
+      "category": "tech-ai",
+      "name": "显存/高速内存",
+      "keywords": "显存 内存 带宽 memory ram",
+      "source": "lucide:memory-stick",
+      "license": "ISC"
+    },
+    {
+      "id": "microchip",
+      "file": "icons/microchip.svg",
+      "category": "tech-ai",
+      "name": "加速芯片/NPU",
+      "keywords": "芯片 加速卡 gpu npu microchip",
+      "source": "lucide:microchip",
+      "license": "ISC"
+    },
+    {
+      "id": "ml-model",
+      "file": "icons/ml-model.svg",
+      "category": "tech-ai",
+      "name": "机器学习模型",
+      "keywords": "机器学习 模型 训练 ai ml",
+      "source": "carbon:machine-learning-model",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "neural-topology",
+      "file": "icons/neural-topology.svg",
+      "category": "tech-ai",
+      "name": "复杂神经网络",
+      "keywords": "神经网络 拓扑 深度学习 neural",
+      "source": "tabler:topology-complex",
+      "license": "MIT"
+    },
+    {
+      "id": "quantum-circuit",
+      "file": "icons/quantum-circuit.svg",
+      "category": "tech-ai",
+      "name": "量子计算/电路",
+      "keywords": "量子 量子比特 电路 quantum",
+      "source": "carbon:circuit-composer",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "ring-sync",
+      "file": "icons/ring-sync.svg",
+      "category": "tech-ai",
+      "name": "环形同步拓扑",
+      "keywords": "环形 分布式 通信 ring",
+      "source": "tabler:topology-ring-3",
+      "license": "MIT"
+    },
+    {
+      "id": "supercomputer",
+      "file": "icons/supercomputer.svg",
+      "category": "tech-ai",
+      "name": "超算/计算节点",
+      "keywords": "超算 裸金属 服务器 dgx",
+      "source": "carbon:bare-metal-server",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "vision-sense",
+      "file": "icons/vision-sense.svg",
+      "category": "tech-ai",
+      "name": "视觉感知/光场",
+      "keywords": "视觉 光场 感知 识别 vision",
+      "source": "lucide:scan-eye",
+      "license": "ISC"
+    },
+    {
+      "id": "aerodynamics",
+      "file": "icons/aerodynamics.svg",
+      "category": "tech-physics",
+      "name": "气动/风洞流场",
+      "keywords": "气动 风洞 流场 流体 wind",
+      "source": "lucide:wind",
+      "license": "ISC"
+    },
+    {
+      "id": "atom-quantum",
+      "file": "icons/atom-quantum.svg",
+      "category": "tech-physics",
+      "name": "量子/原子物理",
+      "keywords": "量子 物理 原子 粒子 atom",
+      "source": "tabler:atom-2",
+      "license": "MIT"
+    },
+    {
+      "id": "axis-3d",
+      "file": "icons/axis-3d.svg",
+      "category": "tech-physics",
+      "name": "三维坐标系",
+      "keywords": "坐标 三维 姿态 空间 axis",
+      "source": "lucide:axis-3d",
+      "license": "ISC"
+    },
+    {
+      "id": "bezier-curve",
+      "file": "icons/bezier-curve.svg",
+      "category": "tech-physics",
+      "name": "参数化曲面/翼型",
+      "keywords": "翼型 曲线 曲面 几何 bezier",
+      "source": "tabler:vector-bezier-2",
+      "license": "MIT"
+    },
+    {
+      "id": "cad-sphere",
+      "file": "icons/cad-sphere.svg",
+      "category": "tech-physics",
+      "name": "三维构型/仿真",
+      "keywords": "三维 构型 几何 仿真 3d",
+      "source": "tabler:cube-3d-sphere",
+      "license": "MIT"
+    },
+    {
+      "id": "electromagnet",
+      "file": "icons/electromagnet.svg",
+      "category": "tech-physics",
+      "name": "电磁场/磁力学",
+      "keywords": "电磁 磁场 物理 magnet",
+      "source": "lucide:magnet",
+      "license": "ISC"
+    },
+    {
+      "id": "fluid-waves",
+      "file": "icons/fluid-waves.svg",
+      "category": "tech-physics",
+      "name": "流体/水动力学",
+      "keywords": "流体 水下 波动 fluid",
+      "source": "lucide:waves",
+      "license": "ISC"
+    },
+    {
+      "id": "math-fn",
+      "file": "icons/math-fn.svg",
+      "category": "tech-physics",
+      "name": "偏微分方程/函数",
+      "keywords": "方程 pde 函数 数学 math",
+      "source": "tabler:math-function",
+      "license": "MIT"
+    },
+    {
+      "id": "math-integral",
+      "file": "icons/math-integral.svg",
+      "category": "tech-physics",
+      "name": "数值积分/求解",
+      "keywords": "积分 微积分 数值 求解 integral",
+      "source": "tabler:math-integrals",
+      "license": "MIT"
+    },
+    {
+      "id": "matrix-fem",
+      "file": "icons/matrix-fem.svg",
+      "category": "tech-physics",
+      "name": "矩阵/有限元",
+      "keywords": "矩阵 有限元 fem 线性代数 matrix",
+      "source": "tabler:matrix",
+      "license": "MIT"
+    },
+    {
+      "id": "optics-prism",
+      "file": "icons/optics-prism.svg",
+      "category": "tech-physics",
+      "name": "光计算/光学棱镜",
+      "keywords": "光计算 光学 棱镜 成像 prism",
+      "source": "tabler:prism",
+      "license": "MIT"
+    },
+    {
+      "id": "orbit-mech",
+      "file": "icons/orbit-mech.svg",
+      "category": "tech-physics",
+      "name": "轨道力学/动力学",
+      "keywords": "轨道 力学 空间 动力学 orbit",
+      "source": "lucide:orbit",
+      "license": "ISC"
+    },
+    {
+      "id": "rotate-3d",
+      "file": "icons/rotate-3d.svg",
+      "category": "tech-physics",
+      "name": "姿态调控/旋转",
+      "keywords": "姿控 旋转 三维 角度 rotate",
+      "source": "lucide:rotate-3d",
+      "license": "ISC"
+    },
+    {
+      "id": "sigma-uq",
+      "file": "icons/sigma-uq.svg",
+      "category": "tech-physics",
+      "name": "不确定性量化/统计",
+      "keywords": "统计 不确定性 uq 概率 sigma",
+      "source": "lucide:sigma",
+      "license": "ISC"
+    },
+    {
+      "id": "telescope",
+      "file": "icons/telescope.svg",
+      "category": "tech-physics",
+      "name": "深空观测/光学",
+      "keywords": "望远镜 观测 遥感 光学 telescope",
+      "source": "lucide:telescope",
+      "license": "ISC"
+    },
+    {
+      "id": "temperature",
+      "file": "icons/temperature.svg",
+      "category": "tech-physics",
+      "name": "温度场/热变形",
+      "keywords": "温度 热变形 传感器 temp",
+      "source": "lucide:thermometer",
+      "license": "ISC"
+    },
+    {
+      "id": "thermal-heat",
+      "file": "icons/thermal-heat.svg",
+      "category": "tech-physics",
+      "name": "热控/燃烧场",
+      "keywords": "热控 燃烧 高温 热流 flame",
+      "source": "lucide:flame",
+      "license": "ISC"
+    },
+    {
+      "id": "wave-pulse",
+      "file": "icons/wave-pulse.svg",
+      "category": "tech-physics",
+      "name": "数字控制/脉冲",
+      "keywords": "控制 脉冲 时序 信号 pulse",
+      "source": "tabler:wave-square",
+      "license": "MIT"
+    },
+    {
+      "id": "wave-sine",
+      "file": "icons/wave-sine.svg",
+      "category": "tech-physics",
+      "name": "波动/物理场",
+      "keywords": "波动 方程 信号 物理场 wave",
+      "source": "tabler:wave-sine",
+      "license": "MIT"
+    },
+    {
+      "id": "waveform",
+      "file": "icons/waveform.svg",
+      "category": "tech-physics",
+      "name": "频谱/声学分析",
+      "keywords": "频谱 声学 振动 波形 audio",
+      "source": "lucide:audio-waveform",
+      "license": "ISC"
+    },
+    {
+      "id": "battery-power",
+      "file": "icons/battery-power.svg",
+      "category": "tech-infra",
+      "name": "储能/供配电",
+      "keywords": "电池 电源 续航 能源 battery",
+      "source": "lucide:battery-charging",
+      "license": "ISC"
+    },
+    {
+      "id": "broadcast",
+      "file": "icons/broadcast.svg",
+      "category": "tech-infra",
+      "name": "空地广播/遥测",
+      "keywords": "广播 遥测 信号 链路 broadcast",
+      "source": "tabler:broadcast",
+      "license": "MIT"
+    },
+    {
+      "id": "bug-repair",
+      "file": "icons/bug-repair.svg",
+      "category": "tech-infra",
+      "name": "报错自修复/调试",
+      "keywords": "调试 报错 自修复 故障 bug",
+      "source": "lucide:bug",
+      "license": "ISC"
+    },
+    {
+      "id": "chart-area",
+      "file": "icons/chart-area.svg",
+      "category": "tech-infra",
+      "name": "趋势包络/置信带",
+      "keywords": "包络 置信区间 趋势 监测 area",
+      "source": "tabler:chart-area-line",
+      "license": "MIT"
+    },
+    {
+      "id": "chart-radar",
+      "file": "icons/chart-radar.svg",
+      "category": "tech-infra",
+      "name": "多维能力雷达图",
+      "keywords": "雷达图 评测 多指标 对比 radar",
+      "source": "tabler:chart-radar",
+      "license": "MIT"
+    },
+    {
+      "id": "chart-scatter",
+      "file": "icons/chart-scatter.svg",
+      "category": "tech-infra",
+      "name": "散点分布/聚类",
+      "keywords": "散点 聚类 数据分析 scatter",
+      "source": "tabler:chart-dots-3",
+      "license": "MIT"
+    },
+    {
+      "id": "dashboard-ops",
+      "file": "icons/dashboard-ops.svg",
+      "category": "tech-infra",
+      "name": "运行监控大屏",
+      "keywords": "大屏 监控 看板 仪表盘 dashboard",
+      "source": "tabler:dashboard",
+      "license": "MIT"
+    },
+    {
+      "id": "genetic-dna",
+      "file": "icons/genetic-dna.svg",
+      "category": "tech-infra",
+      "name": "演化/遗传优化",
+      "keywords": "演化 遗传算法 仿生 dna",
+      "source": "lucide:dna",
+      "license": "ISC"
+    },
+    {
+      "id": "global-net",
+      "file": "icons/global-net.svg",
+      "category": "tech-infra",
+      "name": "全球态势/互联网",
+      "keywords": "全球 互联网 地球 广域网 globe",
+      "source": "lucide:globe",
+      "license": "ISC"
+    },
+    {
+      "id": "gps-nav",
+      "file": "icons/gps-nav.svg",
+      "category": "tech-infra",
+      "name": "卫星定位/GNSS",
+      "keywords": "定位 gnss 拒止 导航 gps",
+      "source": "tabler:gps",
+      "license": "MIT"
+    },
+    {
+      "id": "guidance-nav",
+      "file": "icons/guidance-nav.svg",
+      "category": "tech-infra",
+      "name": "自主制导/航向",
+      "keywords": "制导 导航 航向 飞行 nav",
+      "source": "lucide:navigation",
+      "license": "ISC"
+    },
+    {
+      "id": "locate-fixed",
+      "file": "icons/locate-fixed.svg",
+      "category": "tech-infra",
+      "name": "精准定位/标定",
+      "keywords": "标定 定位 校准 精度 locate",
+      "source": "lucide:locate-fixed",
+      "license": "ISC"
+    },
+    {
+      "id": "microservices",
+      "file": "icons/microservices.svg",
+      "category": "tech-infra",
+      "name": "微服务/多模块解耦",
+      "keywords": "微服务 架构 解耦 插件 micro",
+      "source": "carbon:microservices-1",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "nuclear-env",
+      "file": "icons/nuclear-env.svg",
+      "category": "tech-infra",
+      "name": "核能/极端环境",
+      "keywords": "核能 辐射 极端环境 nuclear",
+      "source": "tabler:radioactive",
+      "license": "MIT"
+    },
+    {
+      "id": "radio-tower",
+      "file": "icons/radio-tower.svg",
+      "category": "tech-infra",
+      "name": "通信基站/中继",
+      "keywords": "基站 中继 天线 无线 tower",
+      "source": "lucide:radio-tower",
+      "license": "ISC"
+    },
+    {
+      "id": "signal-5g",
+      "file": "icons/signal-5g.svg",
+      "category": "tech-infra",
+      "name": "5G/高速数链",
+      "keywords": "5g 通信 数据链 高速 signal",
+      "source": "tabler:signal-5g",
+      "license": "MIT"
+    },
+    {
+      "id": "solar-wing",
+      "file": "icons/solar-wing.svg",
+      "category": "tech-infra",
+      "name": "太阳翼/新能源",
+      "keywords": "太阳能 太阳翼 能源 航天 solar",
+      "source": "tabler:solar-panel-2",
+      "license": "MIT"
+    },
+    {
+      "id": "test-suite",
+      "file": "icons/test-suite.svg",
+      "category": "tech-infra",
+      "name": "自动化测试验证",
+      "keywords": "测试 回归 套件 验证 test",
+      "source": "tabler:test-pipe",
+      "license": "MIT"
+    },
+    {
+      "id": "webhook-event",
+      "file": "icons/webhook-event.svg",
+      "category": "tech-infra",
+      "name": "事件驱动/Webhook",
+      "keywords": "事件 回调 webhook 触发",
+      "source": "lucide:webhook",
+      "license": "ISC"
+    },
+    {
+      "id": "wifi-mesh",
+      "file": "icons/wifi-mesh.svg",
+      "category": "tech-infra",
+      "name": "无线自组网",
+      "keywords": "无线 组网 通信 wifi",
+      "source": "lucide:wifi",
+      "license": "ISC"
+    },
+    {
+      "id": "arrow-right-left",
+      "file": "icons/arrow-right-left.svg",
+      "category": "architecture",
+      "name": "跨网联动/交换",
+      "keywords": "交换 联动 同步 双向 transfer",
+      "source": "lucide:arrow-right-left",
+      "license": "ISC"
+    },
+    {
+      "id": "blocks",
+      "file": "icons/blocks.svg",
+      "category": "architecture",
+      "name": "插件/模块化底座",
+      "keywords": "插件 模块 组合 cordis blocks",
+      "source": "lucide:blocks",
+      "license": "ISC"
+    },
+    {
+      "id": "bot",
+      "file": "icons/bot.svg",
+      "category": "architecture",
+      "name": "Agent 智能体",
+      "keywords": "智能体 agent 机器人 ai",
+      "source": "lucide:bot",
+      "license": "ISC"
+    },
+    {
+      "id": "boxes",
+      "file": "icons/boxes.svg",
+      "category": "architecture",
+      "name": "容器/离线镜像包",
+      "keywords": "容器 打包 离线 docker boxes",
+      "source": "lucide:boxes",
+      "license": "ISC"
+    },
+    {
+      "id": "brain-circuit",
+      "file": "icons/brain-circuit.svg",
+      "category": "architecture",
+      "name": "大模型/神经推理",
+      "keywords": "大模型 推理 大脑 llm ai",
+      "source": "lucide:brain-circuit",
+      "license": "ISC"
+    },
+    {
+      "id": "cloud",
+      "file": "icons/cloud.svg",
+      "category": "architecture",
+      "name": "外网云/云服务",
+      "keywords": "云端 外网 互联网 cloud",
+      "source": "lucide:cloud",
+      "license": "ISC"
+    },
+    {
+      "id": "code",
+      "file": "icons/code.svg",
+      "category": "architecture",
+      "name": "代码工程",
+      "keywords": "代码 开发 编程 code",
+      "source": "lucide:code-2",
+      "license": "ISC"
+    },
+    {
+      "id": "cpu",
+      "file": "icons/cpu.svg",
+      "category": "architecture",
+      "name": "算力芯片/GPU",
+      "keywords": "算力 芯片 gpu spark 硬件",
+      "source": "lucide:cpu",
+      "license": "ISC"
+    },
+    {
+      "id": "database",
+      "file": "icons/database.svg",
+      "category": "architecture",
+      "name": "数据库/台账",
+      "keywords": "数据库 台账 nocodb sql",
+      "source": "lucide:database",
+      "license": "ISC"
+    },
+    {
+      "id": "eye",
+      "file": "icons/eye.svg",
+      "category": "architecture",
+      "name": "人工复核/审计",
+      "keywords": "复核 观测 监控 审查 eye",
+      "source": "lucide:eye",
+      "license": "ISC"
+    },
+    {
+      "id": "git-branch",
+      "file": "icons/git-branch.svg",
+      "category": "architecture",
+      "name": "分支迭代/版本",
+      "keywords": "分支 版本 git 演进 branch",
+      "source": "lucide:git-branch",
+      "license": "ISC"
+    },
+    {
+      "id": "git-merge",
+      "file": "icons/git-merge.svg",
+      "category": "architecture",
+      "name": "融合归口/合入",
+      "keywords": "合并 归口 收敛 merge",
+      "source": "lucide:git-merge",
+      "license": "ISC"
+    },
+    {
+      "id": "key-round",
+      "file": "icons/key-round.svg",
+      "category": "architecture",
+      "name": "统一认证/密钥",
+      "keywords": "认证 sso 密钥 权限 key",
+      "source": "lucide:key-round",
+      "license": "ISC"
+    },
+    {
+      "id": "layers",
+      "file": "icons/layers.svg",
+      "category": "architecture",
+      "name": "分层架构/多学科",
+      "keywords": "分层 架构 堆叠 layers",
+      "source": "lucide:layers",
+      "license": "ISC"
+    },
+    {
+      "id": "lock",
+      "file": "icons/lock.svg",
+      "category": "architecture",
+      "name": "物理隔离/保密",
+      "keywords": "隔离 保密 内网 加密 lock",
+      "source": "lucide:lock",
+      "license": "ISC"
+    },
+    {
+      "id": "network",
+      "file": "icons/network.svg",
+      "category": "architecture",
+      "name": "多节点拓扑网络",
+      "keywords": "网络 拓扑 分布式 节点 network",
+      "source": "lucide:network",
+      "license": "ISC"
+    },
+    {
+      "id": "plug",
+      "file": "icons/plug.svg",
+      "category": "architecture",
+      "name": "MCP 接口/协议",
+      "keywords": "接口 协议 mcp 连接 plug",
+      "source": "lucide:plug",
+      "license": "ISC"
+    },
+    {
+      "id": "qr-code",
+      "file": "icons/qr-code.svg",
+      "category": "architecture",
+      "name": "二维码物理摆渡",
+      "keywords": "二维码 摆渡 扫码 报销 qr",
+      "source": "lucide:qr-code",
+      "license": "ISC"
+    },
+    {
+      "id": "refresh-cw",
+      "file": "icons/refresh-cw.svg",
+      "category": "architecture",
+      "name": "闭环迭代/同步",
+      "keywords": "闭环 迭代 飞轮 同步 loop",
+      "source": "lucide:refresh-cw",
+      "license": "ISC"
+    },
+    {
+      "id": "server",
+      "file": "icons/server.svg",
+      "category": "architecture",
+      "name": "服务器/算力集群",
+      "keywords": "服务器 集群 机房 server",
+      "source": "lucide:server",
+      "license": "ISC"
+    },
+    {
+      "id": "shield-alert",
+      "file": "icons/shield-alert.svg",
+      "category": "architecture",
+      "name": "高危硬拦截",
+      "keywords": "高危 拦截 告警 风险 alert",
+      "source": "lucide:shield-alert",
+      "license": "ISC"
+    },
+    {
+      "id": "shield-check",
+      "file": "icons/shield-check.svg",
+      "category": "architecture",
+      "name": "安全护栏/合规",
+      "keywords": "安全 护栏 校验 审计 shield",
+      "source": "lucide:shield-check",
+      "license": "ISC"
+    },
+    {
+      "id": "terminal",
+      "file": "icons/terminal.svg",
+      "category": "architecture",
+      "name": "CLI 命令行",
+      "keywords": "命令行 终端 cli 脚本 terminal",
+      "source": "lucide:terminal",
+      "license": "ISC"
+    },
+    {
+      "id": "workflow",
+      "file": "icons/workflow.svg",
+      "category": "architecture",
+      "name": "编排工作流",
+      "keywords": "工作流 流程 编排 管道 workflow",
+      "source": "lucide:workflow",
+      "license": "ISC"
+    },
+    {
+      "id": "activity",
+      "file": "icons/activity.svg",
+      "category": "research",
+      "name": "在轨遥测/信号",
+      "keywords": "遥测 监测 波形 异常 activity",
+      "source": "lucide:activity",
+      "license": "ISC"
+    },
+    {
+      "id": "atom",
+      "file": "icons/atom.svg",
+      "category": "research",
+      "name": "物理 AI/科学计算",
+      "keywords": "物理 科学 计算 pde atom",
+      "source": "lucide:atom",
+      "license": "ISC"
+    },
+    {
+      "id": "bar-chart",
+      "file": "icons/bar-chart.svg",
+      "category": "research",
+      "name": "基准统计/对比",
+      "keywords": "统计 柱状图 基准 对比 chart",
+      "source": "lucide:chart-column",
+      "license": "ISC"
+    },
+    {
+      "id": "book-open",
+      "file": "icons/book-open.svg",
+      "category": "research",
+      "name": "文献库/知识图谱",
+      "keywords": "文献 论文 教材 知识库 book",
+      "source": "lucide:book-open",
+      "license": "ISC"
+    },
+    {
+      "id": "box",
+      "file": "icons/box.svg",
+      "category": "research",
+      "name": "三维构型/建模",
+      "keywords": "三维 几何 建模 cad box",
+      "source": "lucide:box",
+      "license": "ISC"
+    },
+    {
+      "id": "compass",
+      "file": "icons/compass.svg",
+      "category": "research",
+      "name": "自主导航/规划",
+      "keywords": "导航 规划 方向 制导 compass",
+      "source": "lucide:compass",
+      "license": "ISC"
+    },
+    {
+      "id": "flask-conical",
+      "file": "icons/flask-conical.svg",
+      "category": "research",
+      "name": "仿真实验/验证",
+      "keywords": "实验 测试 仿真 验证 flask",
+      "source": "lucide:flask-conical",
+      "license": "ISC"
+    },
+    {
+      "id": "gauge",
+      "file": "icons/gauge.svg",
+      "category": "research",
+      "name": "性能指标/提速",
+      "keywords": "性能 速度 仪表盘 效率 gauge",
+      "source": "lucide:gauge",
+      "license": "ISC"
+    },
+    {
+      "id": "grid-3x3",
+      "file": "icons/grid-3x3.svg",
+      "category": "research",
+      "name": "网格剖分/布局",
+      "keywords": "网格 布局 矩阵 有限元 grid",
+      "source": "lucide:grid-3x3",
+      "license": "ISC"
+    },
+    {
+      "id": "line-chart",
+      "file": "icons/line-chart.svg",
+      "category": "research",
+      "name": "收敛曲线/趋势",
+      "keywords": "曲线 趋势 气动 收敛 line",
+      "source": "lucide:chart-line",
+      "license": "ISC"
+    },
+    {
+      "id": "map",
+      "file": "icons/map.svg",
+      "category": "research",
+      "name": "空间态势/建图",
+      "keywords": "地图 建图 态势 地理 map",
+      "source": "lucide:map",
+      "license": "ISC"
+    },
+    {
+      "id": "microscope",
+      "file": "icons/microscope.svg",
+      "category": "research",
+      "name": "机理研究/分析",
+      "keywords": "研究 科研 实验 microscope",
+      "source": "lucide:microscope",
+      "license": "ISC"
+    },
+    {
+      "id": "route",
+      "file": "icons/route.svg",
+      "category": "research",
+      "name": "路径与任务规划",
+      "keywords": "路径 航路 任务规划 route",
+      "source": "lucide:route",
+      "license": "ISC"
+    },
+    {
+      "id": "search",
+      "file": "icons/search.svg",
+      "category": "research",
+      "name": "语义检索/RAG",
+      "keywords": "搜索 检索 查数 rag search",
+      "source": "lucide:search",
+      "license": "ISC"
+    },
+    {
+      "id": "sliders",
+      "file": "icons/sliders.svg",
+      "category": "research",
+      "name": "参数优化/调优",
+      "keywords": "参数 优化 调参 超参 sliders",
+      "source": "lucide:sliders-horizontal",
+      "license": "ISC"
+    },
+    {
+      "id": "sparkles",
+      "file": "icons/sparkles.svg",
+      "category": "research",
+      "name": "智能赋能/生成",
+      "keywords": "智能 生成 赋能 ai sparkles",
+      "source": "lucide:sparkles",
+      "license": "ISC"
+    },
+    {
+      "id": "waypoints",
+      "file": "icons/waypoints.svg",
+      "category": "research",
+      "name": "多点协同航迹",
+      "keywords": "航迹 协同 节点 规划 waypoints",
+      "source": "lucide:waypoints",
+      "license": "ISC"
+    },
+    {
+      "id": "zap",
+      "file": "icons/zap.svg",
+      "category": "research",
+      "name": "实时加速/敏捷",
+      "keywords": "加速 快速 敏捷 实时 zap",
+      "source": "lucide:zap",
+      "license": "ISC"
+    },
+    {
+      "id": "alert-triangle",
+      "file": "icons/alert-triangle.svg",
+      "category": "office",
+      "name": "风险预警/瓶颈",
+      "keywords": "风险 警告 瓶颈 注意 warn",
+      "source": "lucide:triangle-alert",
+      "license": "ISC"
+    },
+    {
+      "id": "award",
+      "file": "icons/award.svg",
+      "category": "office",
+      "name": "专利/成果转化",
+      "keywords": "专利 成果 挂牌 转化 award",
+      "source": "lucide:award",
+      "license": "ISC"
+    },
+    {
+      "id": "bell",
+      "file": "icons/bell.svg",
+      "category": "office",
+      "name": "主动提醒/预警",
+      "keywords": "提醒 通知 告警 催办 bell",
+      "source": "lucide:bell-ring",
+      "license": "ISC"
+    },
+    {
+      "id": "building",
+      "file": "icons/building.svg",
+      "category": "office",
+      "name": "单位/门户协同",
+      "keywords": "单位 门户 院所 组织 building",
+      "source": "lucide:building-2",
+      "license": "ISC"
+    },
+    {
+      "id": "calendar",
+      "file": "icons/calendar.svg",
+      "category": "office",
+      "name": "排班/日程会议",
+      "keywords": "日程 排班 值班 会议 calendar",
+      "source": "lucide:calendar-days",
+      "license": "ISC"
+    },
+    {
+      "id": "check-circle",
+      "file": "icons/check-circle.svg",
+      "category": "office",
+      "name": "完成闭环/通过",
+      "keywords": "完成 成功 通过 达标 ok",
+      "source": "lucide:circle-check",
+      "license": "ISC"
+    },
+    {
+      "id": "clipboard-check",
+      "file": "icons/clipboard-check.svg",
+      "category": "office",
+      "name": "评审/待办体检",
+      "keywords": "评审 清单 待办 检查 clipboard",
+      "source": "lucide:clipboard-check",
+      "license": "ISC"
+    },
+    {
+      "id": "clock",
+      "file": "icons/clock.svg",
+      "category": "office",
+      "name": "周期压缩/时效",
+      "keywords": "时间 效率 周期 定时 clock",
+      "source": "lucide:clock",
+      "license": "ISC"
+    },
+    {
+      "id": "file-check",
+      "file": "icons/file-check.svg",
+      "category": "office",
+      "name": "校验出稿/证明",
+      "keywords": "校验 审核 出稿 证明 check",
+      "source": "lucide:file-check-2",
+      "license": "ISC"
+    },
+    {
+      "id": "file-text",
+      "file": "icons/file-text.svg",
+      "category": "office",
+      "name": "文档/公文模板",
+      "keywords": "文档 word 模板 报告 file",
+      "source": "lucide:file-text",
+      "license": "ISC"
+    },
+    {
+      "id": "folder-sync",
+      "file": "icons/folder-sync.svg",
+      "category": "office",
+      "name": "网盘/资料同步",
+      "keywords": "文件夹 同步 网盘 归档 folder",
+      "source": "lucide:folder-sync",
+      "license": "ISC"
+    },
+    {
+      "id": "layout-grid",
+      "file": "icons/layout-grid.svg",
+      "category": "office",
+      "name": "应用矩阵/总览",
+      "keywords": "矩阵 总览 门户 导航 grid",
+      "source": "lucide:layout-grid",
+      "license": "ISC"
+    },
+    {
+      "id": "mail",
+      "file": "icons/mail.svg",
+      "category": "office",
+      "name": "邮件/收件箱",
+      "keywords": "邮件 邮箱 收件箱 mail",
+      "source": "lucide:mail",
+      "license": "ISC"
+    },
+    {
+      "id": "message-square",
+      "file": "icons/message-square.svg",
+      "category": "office",
+      "name": "群聊/对话交互",
+      "keywords": "消息 对话 微信 钉钉 chat",
+      "source": "lucide:message-square",
+      "license": "ISC"
+    },
+    {
+      "id": "receipt",
+      "file": "icons/receipt.svg",
+      "category": "office",
+      "name": "票据/财务报销",
+      "keywords": "发票 报销 票据 结算 receipt",
+      "source": "lucide:receipt-text",
+      "license": "ISC"
+    },
+    {
+      "id": "scale",
+      "file": "icons/scale.svg",
+      "category": "office",
+      "name": "分工原则/红线",
+      "keywords": "原则 规范 权责 平衡 scale",
+      "source": "lucide:scale",
+      "license": "ISC"
+    },
+    {
+      "id": "send",
+      "file": "icons/send.svg",
+      "category": "office",
+      "name": "指令派发/下发",
+      "keywords": "发送 下发 派单 交付 send",
+      "source": "lucide:send",
+      "license": "ISC"
+    },
+    {
+      "id": "user-check",
+      "file": "icons/user-check.svg",
+      "category": "office",
+      "name": "人工审定/门控",
+      "keywords": "人工 把关 审批 确认 user",
+      "source": "lucide:user-check",
+      "license": "ISC"
+    },
+    {
+      "id": "users",
+      "file": "icons/users.svg",
+      "category": "office",
+      "name": "科研团队/人员",
+      "keywords": "团队 人员 组织 通讯录 users",
+      "source": "lucide:users",
+      "license": "ISC"
+    },
+    {
+      "id": "wallet",
+      "file": "icons/wallet.svg",
+      "category": "office",
+      "name": "科研预算/经费",
+      "keywords": "预算 经费 财务 劳务 wallet",
+      "source": "lucide:wallet",
+      "license": "ISC"
+    },
+    {
+      "id": "logo-deepseek",
+      "file": "logos/deepseek.svg",
+      "category": "logos",
+      "name": "DeepSeek",
+      "keywords": "大模型 DeepSeek V4.1 DSH",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    },
+    {
+      "id": "logo-docker",
+      "file": "logos/docker.svg",
+      "category": "logos",
+      "name": "Docker",
+      "keywords": "容器 离线部署 docker",
+      "source": "simple-icons:docker",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-fastapi",
+      "file": "logos/fastapi.svg",
+      "category": "logos",
+      "name": "FastAPI",
+      "keywords": "后端接口 报销 fastapi",
+      "source": "simple-icons:fastapi",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-github",
+      "file": "logos/github.svg",
+      "category": "logos",
+      "name": "GitHub",
+      "keywords": "代码仓库 开源 github",
+      "source": "simple-icons:github",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-gitlab",
+      "file": "logos/gitlab.svg",
+      "category": "logos",
+      "name": "GitLab",
+      "keywords": "内网代码仓库 ci runner gitlab",
+      "source": "simple-icons:gitlab",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-hermes",
+      "file": "logos/hermes.svg",
+      "category": "logos",
+      "name": "Hermes Agent",
+      "keywords": "智能体 行政助理 小助理",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    },
+    {
+      "id": "logo-kubernetes",
+      "file": "logos/kubernetes.svg",
+      "category": "logos",
+      "name": "Kubernetes",
+      "keywords": "集群编排 k8s",
+      "source": "simple-icons:kubernetes",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-linux",
+      "file": "logos/linux.svg",
+      "category": "logos",
+      "name": "Linux",
+      "keywords": "银河麒麟 操作系统 linux",
+      "source": "simple-icons:linux",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-newapi",
+      "file": "logos/newapi.svg",
+      "category": "logos",
+      "name": "New API",
+      "keywords": "大模型网关 统一代理",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    },
+    {
+      "id": "logo-nvidia",
+      "file": "logos/nvidia.svg",
+      "category": "logos",
+      "name": "NVIDIA",
+      "keywords": "DGX Spark H200 A100 GPU nvidia",
+      "source": "simple-icons:nvidia",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-ollama",
+      "file": "logos/ollama.svg",
+      "category": "logos",
+      "name": "Ollama",
+      "keywords": "本地大模型 ollama",
+      "source": "simple-icons:ollama",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-opencode",
+      "file": "logos/opencode.svg",
+      "category": "logos",
+      "name": "OpenCode",
+      "keywords": "Coding Agent 离线编程",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    },
+    {
+      "id": "logo-pi",
+      "file": "logos/pi.svg",
+      "category": "logos",
+      "name": "Pi Agent",
+      "keywords": "Coding Agent 轻量智能体",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    },
+    {
+      "id": "logo-postgresql",
+      "file": "logos/postgresql.svg",
+      "category": "logos",
+      "name": "PostgreSQL",
+      "keywords": "数据库 预算 pg postgresql",
+      "source": "simple-icons:postgresql",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-python",
+      "file": "logos/python.svg",
+      "category": "logos",
+      "name": "Python",
+      "keywords": "脚本 算法 科学计算 python",
+      "source": "simple-icons:python",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-pytorch",
+      "file": "logos/pytorch.svg",
+      "category": "logos",
+      "name": "PyTorch",
+      "keywords": "深度学习 物理AI pytorch",
+      "source": "simple-icons:pytorch",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-qwen",
+      "file": "logos/qwen.svg",
+      "category": "logos",
+      "name": "通义千问 Qwen",
+      "keywords": "大模型 阿里 Qwen4",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    },
+    {
+      "id": "logo-react",
+      "file": "logos/react.svg",
+      "category": "logos",
+      "name": "React",
+      "keywords": "前端看板 react",
+      "source": "simple-icons:react",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-redis",
+      "file": "logos/redis.svg",
+      "category": "logos",
+      "name": "Redis",
+      "keywords": "缓存 队列 redis",
+      "source": "simple-icons:redis",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-sqlite",
+      "file": "logos/sqlite.svg",
+      "category": "logos",
+      "name": "SQLite",
+      "keywords": "单文件数据库 劳务 文献库 sqlite",
+      "source": "simple-icons:sqlite",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-tauri",
+      "file": "logos/tauri.svg",
+      "category": "logos",
+      "name": "Tauri 2",
+      "keywords": "离线桌面端 tauri",
+      "source": "simple-icons:tauri",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-ubuntu",
+      "file": "logos/ubuntu.svg",
+      "category": "logos",
+      "name": "Ubuntu",
+      "keywords": "系统 离线包 ubuntu",
+      "source": "simple-icons:ubuntu",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-vue",
+      "file": "logos/vue.svg",
+      "category": "logos",
+      "name": "Vue 3",
+      "keywords": "前端界面 vue",
+      "source": "simple-icons:vuedotjs",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-wechat",
+      "file": "logos/wechat.svg",
+      "category": "logos",
+      "name": "微信",
+      "keywords": "微信通知群 wechat",
+      "source": "simple-icons:wechat",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "logo-zhipu",
+      "file": "logos/zhipu.svg",
+      "category": "logos",
+      "name": "智谱 GLM",
+      "keywords": "大模型 智谱 GLM-5.3",
+      "source": "bundled-brand-svg",
+      "license": "Trademark"
+    }
+  ]
+}

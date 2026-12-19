@@ -16,7 +16,7 @@ test('skill discovery skips incomplete versions and selects the newest complete 
       const tools = path.join(directory, 'plugins/cache/openai-primary-runtime/presentations', version, 'skills/presentations/container_tools');
       fs.mkdirSync(tools, { recursive: true });
       if (version === '11.0') continue;
-      for (const file of ['artifact_tool_utils.mjs', 'inspect_presentation_package_integrity.py', 'inspect_presentation_layout_geometry.py', 'render_slides.py', 'mark_artifact_operation_started.mjs']) fs.writeFileSync(path.join(tools, file), '');
+      for (const file of ['artifact_tool_utils.mjs', 'native_layout_slots.mjs', 'inspect_presentation_package_integrity.py', 'inspect_presentation_layout_geometry.py', 'render_slides.py', 'mark_artifact_operation_started.mjs']) fs.writeFileSync(path.join(tools, file), '');
     }
     assert.equal(presentationSkill(), path.join(directory, 'plugins/cache/openai-primary-runtime/presentations/10.0/skills/presentations'));
     process.env.IDRL_PRESENTATIONS_SKILL = path.join(directory, 'missing');

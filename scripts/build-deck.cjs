@@ -4,6 +4,7 @@ const { createHash } = require('node:crypto');
 const path = require('node:path');
 const { root, presentationEnvironment } = require('./asset-runtime.cjs');
 try {
+  if (process.argv[2]) process.env.IDRL_DECK_KIND = process.argv[2];
   const { node } = presentationEnvironment();
   // Keep native rendering resources out of the CLI host. On Windows this
   // runtime can fail during teardown even after every output has been saved.

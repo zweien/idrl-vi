@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve, dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { createHash } from 'node:crypto'
+import { verifyDeckAssets } from './deck-assets.mjs'
 import { spawnSync } from 'node:child_process'
 import runtime from './asset-runtime.cjs'
 import { root, createAdoptionKit, verifySnapshot } from './adoption-kit.mjs'
@@ -16,10 +16,8 @@ export function check({sourceRoot = root} = {}) {
   for (const key of ['presentation','presentationPreview','presentationValidation','foundationPreview']) {
     if (!existsSync(resolve(sourceRoot,manifest[key]))) throw new Error(`Missing ${key}: ${manifest[key]}`)
   }
-  const deck = JSON.parse(readFileSync(resolve(sourceRoot,manifest.presentationValidation),'utf8'))
-  if (!manifest.presentation.endsWith(`/${deck.file}`) || !manifest.presentationPreview.endsWith(`/${deck.pdf}`)) throw new Error('Current deck links disagree with validation-current.json')
-  if (createHash('sha256').update(readFileSync(resolve(sourceRoot,manifest.presentation))).digest('hex') !== deck.sha256) throw new Error('Current deck checksum differs from validation receipt')
-  for (const file of ['README.md',manifest.contract,manifest.adoptionGuide,manifest.componentInventory,'docs/design/shadcn-mapping.md','docs/design/app-shell-integration.md']) {
+  verifyDeckAssets(sourceRoot,manifest)
+  for (const file of ['README.md',manifest.presentationGuide,manifest.contract,manifest.adoptionGuide,manifest.componentInventory,'docs/design/shadcn-mapping.md','docs/design/app-shell-integration.md']) {
     for (const [,url] of readFileSync(resolve(sourceRoot,file),'utf8').matchAll(/\]\(([^\s)]+)\)/g)) {
       if (/^(?:https?:|#)/.test(url)) continue
       if (!existsSync(resolve(dirname(resolve(sourceRoot,file)),url.split('#')[0]))) throw new Error(`Broken link in ${file}: ${url}`)

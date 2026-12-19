@@ -1,0 +1,16 @@
+{
+  "file": "idrl-work-template-v1.pptx",
+  "sha256": "9140fa37b5d05e9fe32101156e280f7c8f08a86554b1305e0ec4b8c12e9381f3",
+  "slides": 14,
+  "nativeTables": 4,
+  "nativeCharts": 0,
+  "embeddedWorkbooks": 0,
+  "packageIntegrity": "pass",
+  "fontPolicyPassed": true,
+  "artifactToolImportPassed": true,
+  "finalDeckRenderedPages": 14,
+  "nativePowerPointEditTestThisRevision": true,
+  "pdf": "idrl-work-template-v1.pdf",
+  "pdfRepresentation": "Raster review from finalized slide previews",
+  "previewScale": 2
+}

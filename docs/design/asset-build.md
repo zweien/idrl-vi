@@ -40,15 +40,17 @@ npm run deck:build
 
 `deck:check` 不生成文件。`deck:build` 使用 bundled Node 的独立渲染 worker，完成 PPTX 导出、结构 / 原生对象 / 字体校验、最终文件重新导入及全部预览渲染后，才发送带 SHA-256 的完成结果。父进程核对校验和再回收 worker，避开当前 Windows 原生图形运行时的退出阶段崩溃；没有收到完成结果、校验不匹配或超时均返回失败。不要直接运行 build-research-deck.mjs，它是 worker 入口。
 
-默认输出 `output/research-template/idrl-research-template-v5.pptx`；已有文件会在生成前拒绝覆盖。后续修订使用新的文件名：
+默认输出为科研 v6，运行 `npm run deck:work` 则输出综合 v1。已有 PPTX 会在生成前拒绝覆盖。若要复现当前版本，分别指定空目录。正式修订时使用新的 `IDRL_DECK_REVISION` 并更新资产索引与说明。
 
 ```powershell
-$env:IDRL_DECK_REVISION = 'v6'
+$env:IDRL_DECK_OUTPUT_DIR = '.scratch/check-research'
 npm run deck:build
-Remove-Item Env:IDRL_DECK_REVISION
+$env:IDRL_DECK_OUTPUT_DIR = '.scratch/check-work'
+npm run deck:work
+Remove-Item Env:IDRL_DECK_OUTPUT_DIR
 ```
 
-最终 PPTX 校验后才更新画廊链接及预览；校验收据保留在 `.scratch/presentation-build/<修订>/run-*/validation.json`。v2 / v3 / v4 保留作历史参考。v5 延续 v4 参照品牌审核稿建立的分层版式（仍用小尺寸 IDRL 字标作为页眉，并在封面 / 结束页保留可读的完整名称），并将全部文本、表格与图表统一为微软雅黑（Microsoft YaHei）。
+构建器调用仓库内的 Skill 绘制共用页眉、页脚和图标，检查字体、原生对象、工作簿和占位，重新导入最终 PPTX 后生成 2 倍 PNG、PDF、逐页提纲和画廊。详细收据位于 `.scratch/presentation-build/<修订>/run-*/validation.json`。人工编辑验证后再记录实测状态。见[演示系统](presentations.md)。
 
 ## 回归检查
 
@@ -59,15 +61,15 @@ npm run build
 npm test
 ```
 
-资产检查包括技能缓存选择与显式覆盖失败；Python 检查包含字体输入以及当前画廊 PPT 的 16 页、4 张表格、3 张图表 / 工作簿和页眉 logo 尺寸约束。自动结构检查不代表已在本轮 PowerPoint / Google Slides 中逐项编辑，也不替代印刷打样。
+资产检查覆盖技能缓存选择与显式覆盖失败。Python 回归检查两套 PPT 的页数、原生表格、备注、页码、PDF 和图形库，同时核对科研版字体、图表工作簿、差值和页眉标志尺寸。实机检查记录见[演示系统](presentations.md)。
 
 ## 当前版本的 PDF 与检查摘要
 
-构建器从最终 PPTX 重新导入并渲染预览，再通过 export-deck-preview.py 合成为同名 PDF，供免安装字体的版式审核。PDF 为栅格预览，不是可编辑或矢量印刷版本。当前版本校验摘要自动写入 output/research-template/validation-current.json；每次构建使用独立 run-* 临时目录，保留历史收据并避免缓存冲突。
+构建器从最终 PPTX 重新导入并渲染预览，再通过 export-deck-preview.py 合成为同名 PDF，供免安装字体的版式审核。PDF 为栅格预览，不是可编辑或矢量印刷版本。校验摘要自动写入对应模板目录下的 validation-current.json。每次构建使用独立 run-* 临时目录，保留历史收据并避免缓存冲突。
 
 ## UI 接入的一致性检查
 
-npm run vi:check 仅需 Python 标准库，会调用 build-tokens.py --check，核对生成 CSS、shadcn aliases、对比度报告、当前资产索引、PPT 校验和、现行文档链接与源码导出依赖。更新 token 后先运行 scripts/build-tokens.py；不需重建品牌或 PPT。npm run vi:export 生成独立接入快照，默认不包含科研二进制材料。
+npm run vi:check 仅需 Python 标准库，会调用 build-tokens.py --check，核对生成 CSS、shadcn aliases、对比度报告、当前资产索引、PPT 校验和、现行文档链接与源码导出依赖。更新 token 后先运行 scripts/build-tokens.py；再运行 npm run deck:sync 同步技能副本。涉及品牌色时先重建 Logo，再同步并重建图形包与演示材料。npm run vi:export 生成独立接入快照，默认不包含科研二进制材料。
 
 默认浏览器 favicon 为透明自适应 favicon.svg；favicon-tile.svg 保留为固定底色应用图标。只更新这两个图标可运行 `.venv-assets/Scripts/python.exe scripts/build-favicon.py`（标准库）；brand:build 也会重建。静态 PNG 不携带 SVG 媒体查询能力。
 
@@ -78,7 +80,7 @@ npm run vi:check 仅需 Python 标准库，会调用 build-tokens.py --check，�
 - `build-brand.py --check` 校验当前 SVG；`--tokens <文件> --output <目录>` 可隔离生成配色变体。
 - `brand-styles.py --check` 校验生成的 `idrl.mplstyle`，不要直接编辑该文件。
 - `build-scientific-charts.py --tokens <文件> --output <目录>` 隔离生成科研图表示例。
-- PPT 调色板支持 `IDRL_TOKEN_FILE`，输出支持 `IDRL_DECK_OUTPUT_DIR`；页眉仍引用当前已生成的 logo PNG，更新品牌色时需先重建品牌资产。通过 `npm run deck:build` 运行，已有文件仍拒绝覆盖。
+- PPT 调色板支持 `IDRL_TOKEN_FILE`，输出支持 `IDRL_DECK_OUTPUT_DIR`；页眉仍引用当前已生成的 logo PNG，更新品牌色时需先重建品牌资产并执行 `npm run deck:sync`。通过 `npm run deck:build` 运行，已有文件仍拒绝覆盖。
 - `vi:check:ui` / `vi:export` 只检查 UI 接入输入；`vi:check` 保留全仓库审计，`vi:verify -- <目录>` 验证导出副本字节。
 
 ## 架构调整验证（2026-10-16）

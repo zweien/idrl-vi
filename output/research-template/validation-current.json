@@ -1,6 +1,6 @@
 {
-  "file": "idrl-research-template-v5.pptx",
-  "sha256": "2cdddd6f419eea7625ef76f760154ea6975d79a681e1c9cae6c4a0b61f9eff31",
+  "file": "idrl-research-template-v6.pptx",
+  "sha256": "159b34deeb624c2750800011a7cd858e60fee7233c9ac64f7a4bef1afe59e27c",
   "slides": 16,
   "nativeTables": 4,
   "nativeCharts": 3,
@@ -9,8 +9,8 @@
   "fontPolicyPassed": true,
   "artifactToolImportPassed": true,
   "finalDeckRenderedPages": 16,
-  "nativePowerPointEditTestThisRevision": false,
-  "pdf": "idrl-research-template-v5.pdf",
+  "nativePowerPointEditTestThisRevision": true,
+  "pdf": "idrl-research-template-v6.pdf",
   "pdfRepresentation": "Raster review from finalized slide previews",
   "previewScale": 2
 }

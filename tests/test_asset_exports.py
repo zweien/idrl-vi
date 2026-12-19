@@ -81,5 +81,48 @@ class AssetExportTests(unittest.TestCase):
         self.assertFalse(pdf.is_encrypted)
 
 
+    def test_both_templates_keep_notes_numbering_and_layouts(self):
+        from pypdf import PdfReader
+        plan = json.loads((ROOT / 'assets/brand/reuse-manifest.json').read_text(encoding='utf8'))
+        for key, count, tables in [('presentation', 16, [5, 7, 8, 11]),
+                                   ('workPresentation', 14, [7, 10, 11, 13])]:
+            with self.subTest(deck=key), ZipFile(ROOT / plan[key]) as deck:
+                folder = (ROOT / plan[key]).parent
+                outline = (folder / 'notes.md').read_text(encoding='utf8')
+                cues = re.findall(r'^## \d+ .*?\n\n(.+)$', outline, re.M)
+                self.assertEqual(len(cues), count)
+                self.assertEqual(len(PdfReader(ROOT / plan[key+'Preview']).pages), count)
+                self.assertTrue(any(name.endswith('.svg') for name in deck.namelist()))
+                pages = [n for n in deck.namelist() if re.fullmatch(r'ppt/slides/slide\d+\.xml', n)]
+                self.assertEqual(len(pages), count)
+                for i, cue in enumerate(cues, 1):
+                    page = ET.fromstring(deck.read(f'ppt/slides/slide{i}.xml'))
+                    words = [t.text for t in page.findall('.//a:t', NS)]
+                    self.assertIn(f'{i:02} / {count}', words)
+                    self.assertEqual(len(page.findall('.//a:tbl', NS)), int(i in tables))
+                    if i == 2:
+                        self.assertIsNotNone(page.find('.//p:ph[@type="title"]', NS))
+                        self.assertIsNotNone(page.find('.//p:ph[@type="subTitle"]', NS))
+                    notes = ET.fromstring(deck.read(f'ppt/notesSlides/notesSlide{i}.xml'))
+                    self.assertIn(cue, [t.text for t in notes.findall('.//a:t', NS)])
+                    self.assertIsNotNone(notes.find('.//a:buChar', NS))
+                    if key == 'workPresentation' and i == 9:
+                        self.assertIn('待补充真实截图或录屏', words)
+                    if key == 'workPresentation' and i == 11:
+                        self.assertTrue({'60%', '90%', '+30 个百分点'}.issubset(words))
+
+    def test_catalog_and_diagram_pack(self):
+        assets = ROOT / 'skills/idrl-deck-craft/assets'
+        items = json.loads((assets / 'icons-index.json').read_text(encoding='utf8'))['items']
+        for directory, count in [('icons', 162), ('logos', 25)]:
+            self.assertEqual(sum(i['file'].startswith(directory + '/') for i in items), count)
+        for item in items:
+            self.assertTrue(ET.parse(assets / item['file']).getroot().tag.endswith('svg'))
+        with ZipFile(assets / 'packs/IDRL-离线图标与流程示意图库.pptx') as deck:
+            self.assertEqual(sum(bool(re.fullmatch(r'ppt/slides/slide\d+\.xml', n))
+                                 for n in deck.namelist()), 14)
+            self.assertIsNone(deck.testzip())
+
+
 if __name__ == '__main__':
     unittest.main()

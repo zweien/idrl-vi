@@ -4,6 +4,10 @@
 
 ## Agent skills
 
+### 演示与图形资产
+
+维护 PPT、汇报模板或离线图形库时，使用仓库内的 [idrl-deck-craft](skills/idrl-deck-craft/SKILL.md)。两套模板、品牌同步和离线分发见 [演示系统](docs/design/presentations.md)。
+
 ### Issue tracker
 
 Issues 统一记录在本仓库的 GitHub Issues 中（通过 `gh` CLI 操作）。详见 `docs/agents/issue-tracker.md`。

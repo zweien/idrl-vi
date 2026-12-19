@@ -1,0 +1,6 @@
+# Pure open-source Python dependencies for air-gapped intranet deployment (pypiserver / pip)
+# Zero proprietary runtimes required.
+python-pptx>=1.0.2
+Pillow>=10.0.0
+# Optional (export_pdf.py falls back to Pillow automatically if omitted):
+reportlab>=4.0.0
